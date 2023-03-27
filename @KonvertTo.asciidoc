@@ -13,20 +13,15 @@ fun Person.toPersonDto() = PersonDto(name = name, age = age)
 ```
 
 ## Parameters
-
-* `constructor`
-+
+### `constructor`
 If your target class has multiple constructors, Konvert tries to automatically determine one constructor (TODO). If you want to enforce a specific constructor, you can use this parameter to define the constructor parameter types here.
 
-* `mapFunctionName`
-+
+### `mapFunctionName`
 This parameter can be used to change the default name of the extension function (which is `to${value.simpleName}`) to whatever you specify. Some use-cases for changing the default: the name gets too long or is already taken.
 
-* `priority`
-+
+### `priority`
 So that Konvert can choose a `TypeConverter` if multiple match, you can define a custom priority to align with your setup (TODO)
 Every `TypeConverter` comes with a priority, so that if multiple `TypeConverter`s match, Konvert will choose the one with higher priority (i.e. smaller value). 
 
-* `mappings`
-+
+### `mappings`
 Define a mapping for each property, which can not be automatically converted (TODO)
