@@ -1,0 +1,3 @@
+Welcome to Konvert!
+
+Konvert is a lightweight Kotlin compiler plugin which is using KSP (Kotlin Symbol Processing) API. The purpose of Konvert is to generate conversion/mapping code for annotated types. As you probably can guess, it was inspired by MapStruct.
