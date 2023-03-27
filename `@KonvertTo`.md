@@ -1,0 +1,1 @@
+The annotation `@KonvertTo` can be applied to classes and will generate an extension function to that class to convert it to the defined class.
