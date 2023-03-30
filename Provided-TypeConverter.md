@@ -55,20 +55,20 @@ Hint: All `TypeConverter` for basic types are enabled by default, if for each so
 | LocalTime       | X      | -               | -              |
 
 ## Enum
-TODO
+TODO: document
 * EnumToEnumConverter
 * EnumToXConverter
 * XToEnumConverter
 
 ## Iterables
-TODO
+TODO: document
 * IterableToIterableConverter
 
 ## Maps
-TODO
+TODO: document
 * MapToMapConverter
 
 ## Other
-TODO
+TODO: document
 * ToAny
 * SameType
