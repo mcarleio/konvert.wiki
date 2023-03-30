@@ -53,3 +53,22 @@ Hint: All `TypeConverter` for basic types are enabled by default, if for each so
 | LocalDate       | X      | -               | -              |
 | OffsetTime      | X      | -               | -              |
 | LocalTime       | X      | -               | -              |
+
+## Enum
+TODO
+* EnumToEnumConverter
+* EnumToXConverter
+* XToEnumConverter
+
+## Iterables
+TODO
+* IterableToIterableConverter
+
+## Maps
+TODO
+* MapToMapConverter
+
+## Other
+TODO
+* ToAny
+* SameType
